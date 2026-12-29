@@ -4,7 +4,7 @@ A parser combinator framework for Common Lisp with an optimizing compiler that c
 
 |---------+-------------------------------------------------|
 | source  | git:https://github.com/bohonghuang/parsonic.git |
-| commit  | d1f0add                                         |
+| commit  | 5c6a554                                         |
 | systems | parsonic parsonic.stream                        |
 |---------+-------------------------------------------------|
  
